@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:52:25.339916+00:00",
+  "updated_at": "2026-11-29T16:52:30.505760+00:00",
   "paper_only": true,
   "presets": {
     "Balanced": {
@@ -224,7 +224,7 @@
     },
     "USD/CAD": {
       "price": 1.4248000383377075,
-      "timestamp": 1795823940,
+      "timestamp": 1795820400,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,

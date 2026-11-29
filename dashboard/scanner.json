@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:52:29.131064+00:00",
+  "updated_at": "2026-11-29T16:52:34.596819+00:00",
   "timeframe": "15m",
   "paper_only": true,
   "session": "New York analysis window 08:00\u201317:00 local time; scanner is informational.",
@@ -39,14 +39,14 @@
     },
     "USD/CAD": {
       "price": 1.4248,
-      "signal": "BUY SETUP",
-      "score": 3,
-      "rsi": 48.77,
-      "atr": 0.000649,
-      "macd": 5.2e-05,
+      "signal": "NEUTRAL",
+      "score": 1,
+      "rsi": 50.65,
+      "atr": 0.00069,
+      "macd": 4.1e-05,
       "vwap": null,
-      "reason": "EMA trend up, MACD positive",
-      "candles": 475
+      "reason": "EMA trend up, MACD negative",
+      "candles": 474
     },
     "USD/CHF": {
       "price": 0.8357,
