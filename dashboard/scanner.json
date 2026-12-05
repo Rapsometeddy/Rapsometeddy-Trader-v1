@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:10:14.137261+00:00",
+  "updated_at": "2026-12-05T12:04:06.280332+00:00",
   "timeframe": "15m",
   "paper_only": true,
   "session": "New York analysis window 08:00\u201317:00 local time; scanner is informational.",
@@ -87,7 +87,7 @@
       "score": 2,
       "rsi": 55.79,
       "atr": 0.054717,
-      "macd": 0.002801,
+      "macd": 0.002809,
       "vwap": null,
       "reason": "EMA trend up, RSI momentum up, MACD negative",
       "candles": 474
@@ -98,7 +98,7 @@
       "score": 1,
       "rsi": 51.13,
       "atr": 0.080357,
-      "macd": 0.014915,
+      "macd": 0.014916,
       "vwap": null,
       "reason": "EMA trend up, MACD negative",
       "candles": 474
@@ -110,19 +110,19 @@
       "rsi": 34.31,
       "atr": 0.709322,
       "macd": -0.507478,
-      "vwap": 346.284941,
+      "vwap": 346.284943,
       "reason": "EMA trend down, RSI momentum down, MACD negative, below VWAP",
       "candles": 131
     },
     "MSFT": {
       "price": 450.0,
       "signal": "NEUTRAL",
-      "score": 0,
+      "score": -2,
       "rsi": 46.69,
       "atr": 1.508395,
-      "macd": -2.715025,
-      "vwap": 449.793928,
-      "reason": "EMA trend down, MACD positive, above VWAP",
+      "macd": -2.71556,
+      "vwap": 450.777183,
+      "reason": "EMA trend down, MACD positive, below VWAP",
       "candles": 131
     },
     "NVDA": {
@@ -131,8 +131,8 @@
       "score": 1,
       "rsi": 55.61,
       "atr": 0.821885,
-      "macd": -1.370906,
-      "vwap": 138.58837,
+      "macd": -1.370903,
+      "vwap": 138.563621,
       "reason": "EMA trend down, RSI momentum up, MACD positive, above VWAP",
       "candles": 131
     },
@@ -142,8 +142,8 @@
       "score": -2,
       "rsi": 47.25,
       "atr": 1.63717,
-      "macd": -2.110133,
-      "vwap": 411.621985,
+      "macd": -2.110139,
+      "vwap": 411.621982,
       "reason": "EMA trend down, MACD positive, below VWAP",
       "candles": 131
     },
@@ -153,8 +153,8 @@
       "score": 1,
       "rsi": 61.15,
       "atr": 0.932979,
-      "macd": -0.519996,
-      "vwap": 254.079078,
+      "macd": -0.519997,
+      "vwap": 254.079081,
       "reason": "EMA trend down, RSI momentum up, MACD positive, above VWAP",
       "candles": 131
     },
@@ -165,7 +165,7 @@
       "rsi": 30.81,
       "atr": 2.48475,
       "macd": -1.952793,
-      "vwap": 632.415215,
+      "vwap": 629.286479,
       "reason": "EMA trend down, RSI momentum down, MACD negative, below VWAP",
       "candles": 131
     }
