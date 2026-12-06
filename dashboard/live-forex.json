@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T01:51:55.534403+00:00",
+  "updated_at": "2026-12-06T10:11:15.637954+00:00",
   "paper_only": true,
   "presets": {
     "Balanced": {
@@ -99,8 +99,8 @@
       }
     },
     "GBP/USD": {
-      "price": 1.2987687587738037,
-      "timestamp": 1796428740,
+      "price": 1.2988362312316895,
+      "timestamp": 1796423340,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
