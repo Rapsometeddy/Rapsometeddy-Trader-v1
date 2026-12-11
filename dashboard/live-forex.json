@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T07:57:40.178896+00:00",
+  "updated_at": "2026-12-11T00:17:28.750344+00:00",
   "paper_only": true,
   "presets": {
     "Balanced": {
@@ -37,8 +37,8 @@
   },
   "markets": {
     "EUR/USD": {
-      "price": 1.0868383646011353,
-      "timestamp": 1796889429,
+      "price": 1.0770059823989868,
+      "timestamp": 1796948230,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -48,10 +48,10 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
+          "last_signal": "BUY",
           "open_position": {
-            "side": "SELL",
-            "entry": 1.0888501405715942
+            "side": "BUY",
+            "entry": 1.0771219730377197
           }
         },
         "Fast Day Trade": {
@@ -62,10 +62,10 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
+          "last_signal": "BUY",
           "open_position": {
-            "side": "SELL",
-            "entry": 1.0888501405715942
+            "side": "BUY",
+            "entry": 1.0771219730377197
           }
         },
         "Trend Study": {
@@ -76,10 +76,10 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
+          "last_signal": "BUY",
           "open_position": {
-            "side": "SELL",
-            "entry": 1.0888501405715942
+            "side": "BUY",
+            "entry": 1.0771219730377197
           }
         },
         "Conservative": {
@@ -90,17 +90,17 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
+          "last_signal": "BUY",
           "open_position": {
-            "side": "SELL",
-            "entry": 1.0888501405715942
+            "side": "BUY",
+            "entry": 1.0771219730377197
           }
         }
       }
     },
     "GBP/USD": {
-      "price": 1.302643060684204,
-      "timestamp": 1796889429,
+      "price": 1.2913556098937988,
+      "timestamp": 1796948230,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -110,10 +110,10 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
+          "last_signal": "BUY",
           "open_position": {
-            "side": "SELL",
-            "entry": 1.3045293092727661
+            "side": "BUY",
+            "entry": 1.2914056777954102
           }
         },
         "Fast Day Trade": {
@@ -124,10 +124,10 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
+          "last_signal": "BUY",
           "open_position": {
-            "side": "SELL",
-            "entry": 1.3045293092727661
+            "side": "BUY",
+            "entry": 1.2914056777954102
           }
         },
         "Trend Study": {
@@ -138,10 +138,10 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
+          "last_signal": "BUY",
           "open_position": {
-            "side": "SELL",
-            "entry": 1.3045293092727661
+            "side": "BUY",
+            "entry": 1.2914056777954102
           }
         },
         "Conservative": {
@@ -152,17 +152,17 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
+          "last_signal": "BUY",
           "open_position": {
-            "side": "SELL",
-            "entry": 1.3045293092727661
+            "side": "BUY",
+            "entry": 1.2914056777954102
           }
         }
       }
     },
     "USD/JPY": {
-      "price": 161.0989990234375,
-      "timestamp": 1796889459,
+      "price": 161.51100158691406,
+      "timestamp": 1796948246,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -172,10 +172,10 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "BUY",
+          "last_signal": "SELL",
           "open_position": {
-            "side": "BUY",
-            "entry": 161.07699584960938
+            "side": "SELL",
+            "entry": 161.51100158691406
           }
         },
         "Fast Day Trade": {
@@ -186,10 +186,10 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
+          "last_signal": "BUY",
           "open_position": {
-            "side": "SELL",
-            "entry": 161.03700256347656
+            "side": "BUY",
+            "entry": 161.5540008544922
           }
         },
         "Trend Study": {
@@ -200,11 +200,8 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
-          "open_position": {
-            "side": "SELL",
-            "entry": 161.0449981689453
-          }
+          "last_signal": "HOLD",
+          "open_position": null
         },
         "Conservative": {
           "starting_balance": 10000.0,
@@ -214,17 +211,14 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "BUY",
-          "open_position": {
-            "side": "BUY",
-            "entry": 161.12399291992188
-          }
+          "last_signal": "HOLD",
+          "open_position": null
         }
       }
     },
     "USD/CAD": {
-      "price": 1.4309899806976318,
-      "timestamp": 1796889459,
+      "price": 1.4404300451278687,
+      "timestamp": 1796948247,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -234,10 +228,10 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "BUY",
+          "last_signal": "SELL",
           "open_position": {
-            "side": "BUY",
-            "entry": 1.429569959640503
+            "side": "SELL",
+            "entry": 1.4400999546051025
           }
         },
         "Fast Day Trade": {
@@ -248,10 +242,10 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "BUY",
+          "last_signal": "SELL",
           "open_position": {
-            "side": "BUY",
-            "entry": 1.429569959640503
+            "side": "SELL",
+            "entry": 1.4400999546051025
           }
         },
         "Trend Study": {
@@ -262,10 +256,10 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "BUY",
+          "last_signal": "SELL",
           "open_position": {
-            "side": "BUY",
-            "entry": 1.429569959640503
+            "side": "SELL",
+            "entry": 1.4400999546051025
           }
         },
         "Conservative": {
@@ -276,17 +270,17 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "BUY",
+          "last_signal": "SELL",
           "open_position": {
-            "side": "BUY",
-            "entry": 1.429569959640503
+            "side": "SELL",
+            "entry": 1.4400999546051025
           }
         }
       }
     },
     "USD/CHF": {
-      "price": 0.8529199957847595,
-      "timestamp": 1796889460,
+      "price": 0.8647500276565552,
+      "timestamp": 1796948248,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -296,10 +290,10 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "BUY",
+          "last_signal": "SELL",
           "open_position": {
-            "side": "BUY",
-            "entry": 0.8534799814224243
+            "side": "SELL",
+            "entry": 0.864579975605011
           }
         },
         "Fast Day Trade": {
@@ -310,10 +304,10 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "BUY",
+          "last_signal": "SELL",
           "open_position": {
-            "side": "BUY",
-            "entry": 0.8534799814224243
+            "side": "SELL",
+            "entry": 0.864579975605011
           }
         },
         "Trend Study": {
@@ -324,10 +318,10 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "BUY",
+          "last_signal": "SELL",
           "open_position": {
-            "side": "BUY",
-            "entry": 0.8534799814224243
+            "side": "SELL",
+            "entry": 0.864579975605011
           }
         },
         "Conservative": {
@@ -338,17 +332,17 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "BUY",
+          "last_signal": "SELL",
           "open_position": {
-            "side": "BUY",
-            "entry": 0.8534799814224243
+            "side": "SELL",
+            "entry": 0.864579975605011
           }
         }
       }
     },
     "AUD/USD": {
-      "price": 0.6579380631446838,
-      "timestamp": 1796889369,
+      "price": 0.6499415040016174,
+      "timestamp": 1796948170,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -358,11 +352,8 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
-          "open_position": {
-            "side": "SELL",
-            "entry": 0.6595436334609985
-          }
+          "last_signal": "HOLD",
+          "open_position": null
         },
         "Fast Day Trade": {
           "starting_balance": 10000.0,
@@ -372,11 +363,8 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
-          "open_position": {
-            "side": "SELL",
-            "entry": 0.6595436334609985
-          }
+          "last_signal": "HOLD",
+          "open_position": null
         },
         "Trend Study": {
           "starting_balance": 10000.0,
@@ -386,11 +374,8 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
-          "open_position": {
-            "side": "SELL",
-            "entry": 0.6595436334609985
-          }
+          "last_signal": "HOLD",
+          "open_position": null
         },
         "Conservative": {
           "starting_balance": 10000.0,
@@ -400,17 +385,14 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
-          "open_position": {
-            "side": "SELL",
-            "entry": 0.6595436334609985
-          }
+          "last_signal": "HOLD",
+          "open_position": null
         }
       }
     },
     "NZD/USD": {
-      "price": 0.5406866669654846,
-      "timestamp": 1796889369,
+      "price": 0.535389244556427,
+      "timestamp": 1796948170,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -420,11 +402,8 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
-          "open_position": {
-            "side": "SELL",
-            "entry": 0.5431535840034485
-          }
+          "last_signal": "HOLD",
+          "open_position": null
         },
         "Fast Day Trade": {
           "starting_balance": 10000.0,
@@ -434,11 +413,8 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
-          "open_position": {
-            "side": "SELL",
-            "entry": 0.5431535840034485
-          }
+          "last_signal": "HOLD",
+          "open_position": null
         },
         "Trend Study": {
           "starting_balance": 10000.0,
@@ -448,11 +424,8 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
-          "open_position": {
-            "side": "SELL",
-            "entry": 0.5431535840034485
-          }
+          "last_signal": "HOLD",
+          "open_position": null
         },
         "Conservative": {
           "starting_balance": 10000.0,
@@ -462,17 +435,14 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
-          "open_position": {
-            "side": "SELL",
-            "entry": 0.5431535840034485
-          }
+          "last_signal": "HOLD",
+          "open_position": null
         }
       }
     },
     "EUR/JPY": {
-      "price": 175.03799438476562,
-      "timestamp": 1796889461,
+      "price": 173.9199981689453,
+      "timestamp": 1796948248,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -482,10 +452,10 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
+          "last_signal": "BUY",
           "open_position": {
-            "side": "SELL",
-            "entry": 175.3300018310547
+            "side": "BUY",
+            "entry": 173.9459991455078
           }
         },
         "Fast Day Trade": {
@@ -496,10 +466,10 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
+          "last_signal": "BUY",
           "open_position": {
-            "side": "SELL",
-            "entry": 175.3300018310547
+            "side": "BUY",
+            "entry": 173.9459991455078
           }
         },
         "Trend Study": {
@@ -510,10 +480,10 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
+          "last_signal": "BUY",
           "open_position": {
-            "side": "SELL",
-            "entry": 175.3300018310547
+            "side": "BUY",
+            "entry": 173.9459991455078
           }
         },
         "Conservative": {
@@ -524,17 +494,17 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
+          "last_signal": "BUY",
           "open_position": {
-            "side": "SELL",
-            "entry": 175.3300018310547
+            "side": "BUY",
+            "entry": 173.9459991455078
           }
         }
       }
     },
     "GBP/JPY": {
-      "price": 209.83900451660156,
-      "timestamp": 1796889462,
+      "price": 208.56100463867188,
+      "timestamp": 1796948248,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -544,10 +514,10 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
+          "last_signal": "BUY",
           "open_position": {
-            "side": "SELL",
-            "entry": 210.1219940185547
+            "side": "BUY",
+            "entry": 208.6009979248047
           }
         },
         "Fast Day Trade": {
@@ -558,10 +528,10 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
+          "last_signal": "BUY",
           "open_position": {
-            "side": "SELL",
-            "entry": 210.1219940185547
+            "side": "BUY",
+            "entry": 208.6009979248047
           }
         },
         "Trend Study": {
@@ -572,10 +542,10 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
+          "last_signal": "BUY",
           "open_position": {
-            "side": "SELL",
-            "entry": 210.1219940185547
+            "side": "BUY",
+            "entry": 208.6009979248047
           }
         },
         "Conservative": {
@@ -586,10 +556,10 @@
           "trades": 0,
           "wins": 0,
           "losses": 0,
-          "last_signal": "SELL",
+          "last_signal": "BUY",
           "open_position": {
-            "side": "SELL",
-            "entry": 210.1219940185547
+            "side": "BUY",
+            "entry": 208.6009979248047
           }
         }
       }
