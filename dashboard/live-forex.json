@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T12:38:02.140381+00:00",
+  "updated_at": "2026-12-14T22:15:44.303451+00:00",
   "paper_only": true,
   "presets": {
     "Balanced": {
@@ -37,8 +37,8 @@
   },
   "markets": {
     "EUR/USD": {
-      "price": 1.0760787725448608,
-      "timestamp": 1797251864,
+      "price": 1.0745755434036255,
+      "timestamp": 1797286541,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -99,8 +99,8 @@
       }
     },
     "GBP/USD": {
-      "price": 1.2875646352767944,
-      "timestamp": 1797251864,
+      "price": 1.2850167751312256,
+      "timestamp": 1797286541,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -161,8 +161,8 @@
       }
     },
     "USD/JPY": {
-      "price": 161.8730010986328,
-      "timestamp": 1797251881,
+      "price": 161.71099853515625,
+      "timestamp": 1797286542,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -223,8 +223,8 @@
       }
     },
     "USD/CAD": {
-      "price": 1.4409600496292114,
-      "timestamp": 1797251882,
+      "price": 1.4429099559783936,
+      "timestamp": 1797286541,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -285,8 +285,8 @@
       }
     },
     "USD/CHF": {
-      "price": 0.8646199703216553,
-      "timestamp": 1797251883,
+      "price": 0.8659899830818176,
+      "timestamp": 1797286543,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -347,8 +347,8 @@
       }
     },
     "AUD/USD": {
-      "price": 0.6488029360771179,
-      "timestamp": 1797251864,
+      "price": 0.6457445621490479,
+      "timestamp": 1797286541,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -366,16 +366,16 @@
         },
         "Fast Day Trade": {
           "starting_balance": 10000.0,
-          "ending_balance": 10000.0,
-          "total_pnl": 0.0,
-          "return_pct": 0.0,
-          "trades": 0,
+          "ending_balance": 9900.0,
+          "total_pnl": -100.0,
+          "return_pct": -1.0,
+          "trades": 1,
           "wins": 0,
-          "losses": 0,
-          "last_signal": "BUY",
+          "losses": 1,
+          "last_signal": "SELL",
           "open_position": {
-            "side": "BUY",
-            "entry": 0.6526136994361877
+            "side": "SELL",
+            "entry": 0.6458279490470886
           }
         },
         "Trend Study": {
@@ -394,23 +394,23 @@
         },
         "Conservative": {
           "starting_balance": 10000.0,
-          "ending_balance": 10000.0,
-          "total_pnl": 0.0,
-          "return_pct": 0.0,
-          "trades": 0,
+          "ending_balance": 9900.0,
+          "total_pnl": -100.0,
+          "return_pct": -1.0,
+          "trades": 1,
           "wins": 0,
-          "losses": 0,
-          "last_signal": "BUY",
+          "losses": 1,
+          "last_signal": "SELL",
           "open_position": {
-            "side": "BUY",
-            "entry": 0.6526136994361877
+            "side": "SELL",
+            "entry": 0.6458279490470886
           }
         }
       }
     },
     "NZD/USD": {
-      "price": 0.5367686152458191,
-      "timestamp": 1797251864,
+      "price": 0.5348737239837646,
+      "timestamp": 1797286541,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -471,8 +471,8 @@
       }
     },
     "EUR/JPY": {
-      "price": 174.1439971923828,
-      "timestamp": 1797251883,
+      "price": 173.58299255371094,
+      "timestamp": 1797286541,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -533,8 +533,8 @@
       }
     },
     "GBP/JPY": {
-      "price": 208.4199981689453,
-      "timestamp": 1797251884,
+      "price": 207.81700134277344,
+      "timestamp": 1797286546,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
