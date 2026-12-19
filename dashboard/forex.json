@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T23:13:03.182244+00:00",
+  "updated_at": "2026-12-19T02:06:03.130636+00:00",
   "source": "Yahoo Finance chart endpoint (public, unofficial)",
   "paper_only": true,
   "session_timezone": "America/New_York",
@@ -14,7 +14,7 @@
       "range": "5d",
       "interval": "5m",
       "session": "New York 08:00\u201317:00 local time",
-      "fetched_at": "2026-12-18T23:13:02.382543+00:00",
+      "fetched_at": "2026-12-19T02:06:02.120385+00:00",
       "paper_simulation": {
         "starting_balance": 10000.0,
         "ending_balance": 10037.341273801998,
@@ -2199,7 +2199,7 @@
       "range": "5d",
       "interval": "5m",
       "session": "New York 08:00\u201317:00 local time",
-      "fetched_at": "2026-12-18T23:13:02.529753+00:00",
+      "fetched_at": "2026-12-19T02:06:02.297600+00:00",
       "paper_simulation": {
         "starting_balance": 10000.0,
         "ending_balance": 9954.408541681023,
@@ -4379,12 +4379,12 @@
       "symbol": "JPY=X",
       "currency": "JPY",
       "latest_close": 161.7790069580078,
-      "latest_timestamp": 1797631185,
+      "latest_timestamp": 1797630900,
       "signal": "BUY",
       "range": "5d",
       "interval": "5m",
       "session": "New York 08:00\u201317:00 local time",
-      "fetched_at": "2026-12-18T23:13:02.640239+00:00",
+      "fetched_at": "2026-12-19T02:06:02.468190+00:00",
       "paper_simulation": {
         "starting_balance": 10000.0,
         "ending_balance": 10000.432413937366,
@@ -4397,6 +4397,18 @@
         "max_drawdown_pct": 0.0
       },
       "candles": [
+        {
+          "timestamp": 1797523200,
+          "open": 161.57200622558594,
+          "high": 161.60000610351562,
+          "low": 161.53500366210938,
+          "close": 161.552001953125,
+          "volume": 0.0,
+          "ema_fast": 161.50608592767517,
+          "ema_slow": 161.61173103827298,
+          "rsi": 53.64724874171524,
+          "signal": "HOLD"
+        },
         {
           "timestamp": 1797523500,
           "open": 161.54400634765625,
@@ -6544,18 +6556,6 @@
           "ema_slow": 161.72029871724632,
           "rsi": 55.050267725696806,
           "signal": "BUY"
-        },
-        {
-          "timestamp": 1797631185,
-          "open": 161.7790069580078,
-          "high": 161.7790069580078,
-          "low": 161.7790069580078,
-          "close": 161.7790069580078,
-          "volume": 0.0,
-          "ema_fast": 161.7737436675183,
-          "ema_slow": 161.72260100119777,
-          "rsi": 55.050267725696806,
-          "signal": "BUY"
         }
       ]
     },
@@ -6569,7 +6569,7 @@
       "range": "5d",
       "interval": "5m",
       "session": "New York 08:00\u201317:00 local time",
-      "fetched_at": "2026-12-18T23:13:02.794454+00:00",
+      "fetched_at": "2026-12-19T02:06:02.639315+00:00",
       "paper_simulation": {
         "starting_balance": 10000.0,
         "ending_balance": 10010.018339653925,
@@ -8754,7 +8754,7 @@
       "range": "5d",
       "interval": "5m",
       "session": "New York 08:00\u201317:00 local time",
-      "fetched_at": "2026-12-18T23:13:02.919052+00:00",
+      "fetched_at": "2026-12-19T02:06:02.772921+00:00",
       "paper_simulation": {
         "starting_balance": 10000.0,
         "ending_balance": 10002.531565613766,
@@ -10934,12 +10934,12 @@
       "symbol": "CHF=X",
       "currency": "CHF",
       "latest_close": 0.8692799806594849,
-      "latest_timestamp": 1797631185,
+      "latest_timestamp": 1797630900,
       "signal": "BUY",
       "range": "5d",
       "interval": "5m",
       "session": "New York 08:00\u201317:00 local time",
-      "fetched_at": "2026-12-18T23:13:03.049221+00:00",
+      "fetched_at": "2026-12-19T02:06:02.934374+00:00",
       "paper_simulation": {
         "starting_balance": 10000.0,
         "ending_balance": 9970.667019425702,
@@ -10952,6 +10952,18 @@
         "max_drawdown_pct": 0.29332980574297834
       },
       "candles": [
+        {
+          "timestamp": 1797523200,
+          "open": 0.86940997838974,
+          "high": 0.8694300055503845,
+          "low": 0.868340015411377,
+          "close": 0.8684800267219543,
+          "volume": 0.0,
+          "ema_fast": 0.8697862113470047,
+          "ema_slow": 0.8705310236251371,
+          "rsi": 32.76992078235064,
+          "signal": "SELL"
+        },
         {
           "timestamp": 1797523500,
           "open": 0.8684700131416321,
@@ -13099,18 +13111,6 @@
           "ema_slow": 0.8687505877956684,
           "rsi": 62.320423164113016,
           "signal": "BUY"
-        },
-        {
-          "timestamp": 1797631185,
-          "open": 0.8692799806594849,
-          "high": 0.8692799806594849,
-          "low": 0.8692799806594849,
-          "close": 0.8692799806594849,
-          "volume": 0.0,
-          "ema_fast": 0.8690718845935317,
-          "ema_slow": 0.8687713483001318,
-          "rsi": 62.32042316411301,
-          "signal": "BUY"
         }
       ]
     },
@@ -13124,7 +13124,7 @@
       "range": "5d",
       "interval": "5m",
       "session": "New York 08:00\u201317:00 local time",
-      "fetched_at": "2026-12-18T23:13:03.182159+00:00",
+      "fetched_at": "2026-12-19T02:06:03.130527+00:00",
       "paper_simulation": {
         "starting_balance": 10000.0,
         "ending_balance": 10003.74819055267,
