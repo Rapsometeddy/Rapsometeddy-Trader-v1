@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:14:00.331307+00:00",
+  "updated_at": "2026-12-20T22:34:47.463377+00:00",
   "paper_only": true,
   "presets": {
     "Balanced": {
@@ -37,8 +37,8 @@
   },
   "markets": {
     "EUR/USD": {
-      "price": 1.066894292831421,
-      "timestamp": 1797638340,
+      "price": 1.067121982574463,
+      "timestamp": 1797632940,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -99,8 +99,8 @@
       }
     },
     "GBP/USD": {
-      "price": 1.2772045135498047,
-      "timestamp": 1797638340,
+      "price": 1.2770087718963623,
+      "timestamp": 1797632940,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
