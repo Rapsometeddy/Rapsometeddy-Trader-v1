@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T02:53:52.671761+00:00",
+  "updated_at": "2026-12-21T09:51:02.325937+00:00",
   "source": "Yahoo Finance chart endpoint (public, unofficial)",
   "paper_only": true,
   "session_timezone": "America/New_York",
@@ -14,7 +14,7 @@
       "range": "5d",
       "interval": "5m",
       "session": "New York 08:00\u201317:00 local time",
-      "fetched_at": "2026-12-21T02:53:51.101809+00:00",
+      "fetched_at": "2026-12-21T09:51:01.616179+00:00",
       "paper_simulation": {
         "starting_balance": 10000.0,
         "ending_balance": 9967.993047508176,
@@ -2199,7 +2199,7 @@
       "range": "5d",
       "interval": "5m",
       "session": "New York 08:00\u201317:00 local time",
-      "fetched_at": "2026-12-21T02:53:51.329619+00:00",
+      "fetched_at": "2026-12-21T09:51:01.737197+00:00",
       "paper_simulation": {
         "starting_balance": 10000.0,
         "ending_balance": 10018.389813641952,
@@ -4384,7 +4384,7 @@
       "range": "5d",
       "interval": "5m",
       "session": "New York 08:00\u201317:00 local time",
-      "fetched_at": "2026-12-21T02:53:51.557434+00:00",
+      "fetched_at": "2026-12-21T09:51:01.875872+00:00",
       "paper_simulation": {
         "starting_balance": 10000.0,
         "ending_balance": 10008.515187135443,
@@ -6569,7 +6569,7 @@
       "range": "5d",
       "interval": "5m",
       "session": "New York 08:00\u201317:00 local time",
-      "fetched_at": "2026-12-21T02:53:51.786365+00:00",
+      "fetched_at": "2026-12-21T09:51:01.993959+00:00",
       "paper_simulation": {
         "starting_balance": 10000.0,
         "ending_balance": 9984.163828107554,
@@ -8754,7 +8754,7 @@
       "range": "5d",
       "interval": "5m",
       "session": "New York 08:00\u201317:00 local time",
-      "fetched_at": "2026-12-21T02:53:52.072614+00:00",
+      "fetched_at": "2026-12-21T09:51:02.097666+00:00",
       "paper_simulation": {
         "starting_balance": 10000.0,
         "ending_balance": 9993.44051421404,
@@ -10939,7 +10939,7 @@
       "range": "5d",
       "interval": "5m",
       "session": "New York 08:00\u201317:00 local time",
-      "fetched_at": "2026-12-21T02:53:52.374816+00:00",
+      "fetched_at": "2026-12-21T09:51:02.218416+00:00",
       "paper_simulation": {
         "starting_balance": 10000.0,
         "ending_balance": 9996.776949760142,
@@ -13124,7 +13124,7 @@
       "range": "5d",
       "interval": "5m",
       "session": "New York 08:00\u201317:00 local time",
-      "fetched_at": "2026-12-21T02:53:52.671690+00:00",
+      "fetched_at": "2026-12-21T09:51:02.325796+00:00",
       "paper_simulation": {
         "starting_balance": 10000.0,
         "ending_balance": 9995.716071632674,
