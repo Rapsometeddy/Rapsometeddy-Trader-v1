@@ -1,173 +1,173 @@
 {
-  "updated_at": "2026-12-22T14:30:34.287901+00:00",
+  "updated_at": "2026-12-22T20:33:21.717633+00:00",
   "timeframe": "15m",
   "paper_only": true,
   "session": "New York analysis window 08:00\u201317:00 local time; scanner is informational.",
   "markets": {
     "EUR/USD": {
-      "price": 1.070435,
-      "signal": "NEUTRAL",
-      "score": 1,
-      "rsi": 53.85,
-      "atr": 0.00054,
-      "macd": 5.1e-05,
+      "price": 1.070549,
+      "signal": "BUY SETUP",
+      "score": 4,
+      "rsi": 69.99,
+      "atr": 0.000213,
+      "macd": 8.2e-05,
       "vwap": null,
-      "reason": "EMA trend up, MACD negative",
-      "candles": 437
+      "reason": "EMA trend up, RSI momentum up, MACD positive",
+      "candles": 462
     },
     "GBP/USD": {
-      "price": 1.279607,
+      "price": 1.279394,
       "signal": "NEUTRAL",
       "score": 2,
-      "rsi": 59.86,
-      "atr": 0.000846,
-      "macd": 0.000711,
+      "rsi": 77.69,
+      "atr": 0.000314,
+      "macd": 0.000161,
       "vwap": null,
       "reason": "EMA trend up, RSI momentum up, MACD negative",
-      "candles": 437
+      "candles": 462
     },
     "USD/JPY": {
-      "price": 161.638,
-      "signal": "BUY SETUP",
-      "score": 4,
-      "rsi": 57.45,
-      "atr": 0.060571,
-      "macd": 0.02308,
-      "vwap": null,
-      "reason": "EMA trend up, RSI momentum up, MACD positive",
-      "candles": 435
-    },
-    "USD/CAD": {
-      "price": 1.4334,
-      "signal": "SELL SETUP",
-      "score": -4,
-      "rsi": 21.81,
-      "atr": 0.001149,
-      "macd": -0.000707,
-      "vwap": null,
-      "reason": "EMA trend down, RSI momentum down, MACD negative",
-      "candles": 437
-    },
-    "USD/CHF": {
-      "price": 0.86304,
-      "signal": "SELL SETUP",
-      "score": -4,
-      "rsi": 21.56,
-      "atr": 0.000688,
-      "macd": -0.00061,
-      "vwap": null,
-      "reason": "EMA trend down, RSI momentum down, MACD negative",
-      "candles": 435
-    },
-    "AUD/USD": {
-      "price": 0.650449,
+      "price": 161.682007,
       "signal": "NEUTRAL",
       "score": 1,
-      "rsi": 53.34,
-      "atr": 0.00032,
-      "macd": 0.000209,
+      "rsi": 52.28,
+      "atr": 0.030646,
+      "macd": 0.016829,
       "vwap": null,
       "reason": "EMA trend up, MACD negative",
-      "candles": 439
+      "candles": 460
     },
-    "NZD/USD": {
-      "price": 0.539113,
-      "signal": "BUY SETUP",
-      "score": 4,
-      "rsi": 70.64,
-      "atr": 0.000337,
-      "macd": 0.000484,
-      "vwap": null,
-      "reason": "EMA trend up, RSI momentum up, MACD positive",
-      "candles": 437
-    },
-    "EUR/JPY": {
-      "price": 173.029007,
-      "signal": "BUY SETUP",
-      "score": 4,
-      "rsi": 66.29,
-      "atr": 0.08864,
-      "macd": 0.03495,
-      "vwap": null,
-      "reason": "EMA trend up, RSI momentum up, MACD positive",
-      "candles": 437
-    },
-    "GBP/JPY": {
-      "price": 206.858994,
-      "signal": "BUY SETUP",
-      "score": 4,
-      "rsi": 67.2,
-      "atr": 0.138645,
-      "macd": 0.144226,
-      "vwap": null,
-      "reason": "EMA trend up, RSI momentum up, MACD positive",
-      "candles": 437
-    },
-    "AAPL": {
-      "price": 344.619995,
-      "signal": "BUY SETUP",
-      "score": 5,
-      "rsi": 82.6,
-      "atr": 0.690242,
-      "macd": 1.104117,
-      "vwap": 341.089269,
-      "reason": "EMA trend up, RSI momentum up, MACD positive, above VWAP",
-      "candles": 105
-    },
-    "MSFT": {
-      "price": 459.75,
+    "USD/CAD": {
+      "price": 1.4348,
       "signal": "NEUTRAL",
-      "score": -1,
-      "rsi": 37.7,
-      "atr": 0.931412,
-      "macd": 0.67026,
-      "vwap": 462.447057,
-      "reason": "EMA trend up, RSI momentum down, MACD negative, below VWAP",
-      "candles": 105
+      "score": -2,
+      "rsi": 40.22,
+      "atr": 0.000767,
+      "macd": -6.7e-05,
+      "vwap": null,
+      "reason": "EMA trend down, RSI momentum down, MACD positive",
+      "candles": 462
     },
-    "NVDA": {
-      "price": 134.300003,
-      "signal": "SELL SETUP",
-      "score": -3,
-      "rsi": 11.13,
-      "atr": 1.069643,
-      "macd": -0.364466,
-      "vwap": 141.303088,
-      "reason": "RSI momentum down, MACD negative, below VWAP",
-      "candles": 105
+    "USD/CHF": {
+      "price": 0.86506,
+      "signal": "NEUTRAL",
+      "score": 1,
+      "rsi": 50.0,
+      "atr": 0.000279,
+      "macd": 0.000144,
+      "vwap": null,
+      "reason": "MACD positive",
+      "candles": 460
     },
-    "TSLA": {
-      "price": 385.665009,
-      "signal": "SELL SETUP",
-      "score": -3,
-      "rsi": 12.86,
-      "atr": 1.501035,
-      "macd": -0.258418,
-      "vwap": 393.819773,
-      "reason": "RSI momentum down, MACD negative, below VWAP",
-      "candles": 105
-    },
-    "AMZN": {
-      "price": 270.869995,
-      "signal": "BUY SETUP",
-      "score": 5,
-      "rsi": 74.24,
-      "atr": 0.624795,
-      "macd": 0.886738,
-      "vwap": 268.741595,
-      "reason": "EMA trend up, RSI momentum up, MACD positive, above VWAP",
-      "candles": 105
-    },
-    "META": {
-      "price": 727.580017,
+    "AUD/USD": {
+      "price": 0.650491,
       "signal": "NEUTRAL",
       "score": 2,
-      "rsi": 51.56,
-      "atr": 2.364646,
-      "macd": 0.675646,
-      "vwap": 725.168944,
-      "reason": "EMA trend up, MACD negative, above VWAP",
-      "candles": 105
+      "rsi": 74.27,
+      "atr": 0.000157,
+      "macd": 7.4e-05,
+      "vwap": null,
+      "reason": "EMA trend up, RSI momentum up, MACD negative",
+      "candles": 464
+    },
+    "NZD/USD": {
+      "price": 0.538851,
+      "signal": "NEUTRAL",
+      "score": 2,
+      "rsi": 67.3,
+      "atr": 0.000158,
+      "macd": 0.000101,
+      "vwap": null,
+      "reason": "EMA trend up, RSI momentum up, MACD negative",
+      "candles": 462
+    },
+    "EUR/JPY": {
+      "price": 173.029999,
+      "signal": "NEUTRAL",
+      "score": 2,
+      "rsi": 65.7,
+      "atr": 0.039283,
+      "macd": 0.028238,
+      "vwap": null,
+      "reason": "EMA trend up, RSI momentum up, MACD negative",
+      "candles": 462
+    },
+    "GBP/JPY": {
+      "price": 206.835999,
+      "signal": "NEUTRAL",
+      "score": 2,
+      "rsi": 83.82,
+      "atr": 0.055715,
+      "macd": 0.046822,
+      "vwap": null,
+      "reason": "EMA trend up, RSI momentum up, MACD negative",
+      "candles": 462
+    },
+    "AAPL": {
+      "price": 341.809998,
+      "signal": "BUY SETUP",
+      "score": 3,
+      "rsi": 63.46,
+      "atr": 0.432085,
+      "macd": 0.117489,
+      "vwap": 341.496865,
+      "reason": "EMA trend up, RSI momentum up, MACD negative, above VWAP",
+      "candles": 130
+    },
+    "MSFT": {
+      "price": 457.350006,
+      "signal": "BUY SETUP",
+      "score": 3,
+      "rsi": 59.97,
+      "atr": 0.740529,
+      "macd": -0.322577,
+      "vwap": 457.259433,
+      "reason": "RSI momentum up, MACD positive, above VWAP",
+      "candles": 130
+    },
+    "NVDA": {
+      "price": 135.164993,
+      "signal": "NEUTRAL",
+      "score": -1,
+      "rsi": 68.34,
+      "atr": 0.363877,
+      "macd": -0.731243,
+      "vwap": 135.240264,
+      "reason": "EMA trend down, RSI momentum up, MACD positive, below VWAP",
+      "candles": 130
+    },
+    "TSLA": {
+      "price": 391.709015,
+      "signal": "BUY SETUP",
+      "score": 5,
+      "rsi": 68.11,
+      "atr": 1.058973,
+      "macd": 0.172409,
+      "vwap": 388.945813,
+      "reason": "EMA trend up, RSI momentum up, MACD positive, above VWAP",
+      "candles": 130
+    },
+    "AMZN": {
+      "price": 272.290009,
+      "signal": "BUY SETUP",
+      "score": 3,
+      "rsi": 72.9,
+      "atr": 0.459638,
+      "macd": 0.654613,
+      "vwap": 271.485117,
+      "reason": "EMA trend up, RSI momentum up, MACD negative, above VWAP",
+      "candles": 130
+    },
+    "META": {
+      "price": 731.879028,
+      "signal": "NEUTRAL",
+      "score": 0,
+      "rsi": 51.0,
+      "atr": 1.763606,
+      "macd": 1.104045,
+      "vwap": 733.450773,
+      "reason": "EMA trend up, MACD negative, below VWAP",
+      "candles": 130
     }
   }
 }
