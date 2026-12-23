@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-23T06:39:05.897452+00:00",
+  "updated_at": "2026-12-23T14:24:18.254337+00:00",
   "timeframe": "15m",
   "paper_only": true,
   "session": "New York analysis window 08:00\u201317:00 local time; scanner is informational.",
   "markets": {
     "EUR/USD": {
-      "price": 1.068034,
+      "price": 1.067122,
       "signal": "SELL SETUP",
       "score": -4,
-      "rsi": 27.99,
-      "atr": 0.00031,
-      "macd": -0.000535,
+      "rsi": 23.07,
+      "atr": 0.000358,
+      "macd": -0.000419,
       "vwap": null,
       "reason": "EMA trend down, RSI momentum down, MACD negative",
-      "candles": 406
+      "candles": 437
     },
     "GBP/USD": {
-      "price": 1.276129,
+      "price": 1.274405,
       "signal": "SELL SETUP",
       "score": -4,
-      "rsi": 22.04,
-      "atr": 0.000395,
-      "macd": -0.000705,
+      "rsi": 26.79,
+      "atr": 0.000539,
+      "macd": -0.000607,
       "vwap": null,
       "reason": "EMA trend down, RSI momentum down, MACD negative",
-      "candles": 406
+      "candles": 437
     },
     "USD/JPY": {
-      "price": 161.634995,
-      "signal": "NEUTRAL",
-      "score": 1,
-      "rsi": 54.63,
-      "atr": 0.040644,
-      "macd": 0.004321,
+      "price": 161.832993,
+      "signal": "BUY SETUP",
+      "score": 4,
+      "rsi": 66.36,
+      "atr": 0.047144,
+      "macd": 0.033362,
       "vwap": null,
-      "reason": "EMA trend up, MACD negative",
-      "candles": 404
+      "reason": "EMA trend up, RSI momentum up, MACD positive",
+      "candles": 435
     },
     "USD/CAD": {
-      "price": 1.43624,
+      "price": 1.43851,
       "signal": "BUY SETUP",
       "score": 4,
-      "rsi": 73.98,
-      "atr": 0.000683,
-      "macd": 0.000395,
+      "rsi": 69.25,
+      "atr": 0.000933,
+      "macd": 0.000541,
       "vwap": null,
       "reason": "EMA trend up, RSI momentum up, MACD positive",
-      "candles": 406
+      "candles": 437
     },
     "USD/CHF": {
-      "price": 0.86621,
+      "price": 0.86698,
       "signal": "BUY SETUP",
       "score": 4,
-      "rsi": 73.28,
-      "atr": 0.000354,
-      "macd": 0.00035,
+      "rsi": 69.47,
+      "atr": 0.00048,
+      "macd": 0.000222,
       "vwap": null,
       "reason": "EMA trend up, RSI momentum up, MACD positive",
-      "candles": 404
+      "candles": 435
     },
     "AUD/USD": {
-      "price": 0.649182,
-      "signal": "NEUTRAL",
-      "score": -2,
-      "rsi": 36.95,
-      "atr": 0.000202,
-      "macd": -0.000309,
+      "price": 0.648719,
+      "signal": "SELL SETUP",
+      "score": -4,
+      "rsi": 29.69,
+      "atr": 0.000277,
+      "macd": -0.000203,
       "vwap": null,
-      "reason": "EMA trend down, RSI momentum down, MACD positive",
-      "candles": 408
+      "reason": "EMA trend down, RSI momentum down, MACD negative",
+      "candles": 439
     },
     "NZD/USD": {
       "price": 0.536653,
       "signal": "SELL SETUP",
       "score": -4,
-      "rsi": 29.65,
-      "atr": 0.000249,
-      "macd": -0.000499,
+      "rsi": 30.52,
+      "atr": 0.000202,
+      "macd": -9.1e-05,
       "vwap": null,
       "reason": "EMA trend down, RSI momentum down, MACD negative",
-      "candles": 406
+      "candles": 437
     },
     "EUR/JPY": {
-      "price": 172.574005,
+      "price": 172.651001,
       "signal": "SELL SETUP",
       "score": -4,
-      "rsi": 26.44,
-      "atr": 0.058285,
-      "macd": -0.077726,
+      "rsi": 42.15,
+      "atr": 0.08736,
+      "macd": -0.030383,
       "vwap": null,
       "reason": "EMA trend down, RSI momentum down, MACD negative",
-      "candles": 406
+      "candles": 437
     },
     "GBP/JPY": {
-      "price": 206.259995,
+      "price": 206.222,
       "signal": "SELL SETUP",
       "score": -4,
-      "rsi": 24.37,
-      "atr": 0.081286,
-      "macd": -0.099394,
+      "rsi": 41.11,
+      "atr": 0.10793,
+      "macd": -0.05064,
       "vwap": null,
       "reason": "EMA trend down, RSI momentum down, MACD negative",
-      "candles": 406
+      "candles": 437
     },
     "AAPL": {
       "price": 341.540009,
