@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T01:42:03.126356+00:00",
+  "updated_at": "2026-12-27T07:51:40.922990+00:00",
   "timeframe": "15m",
   "paper_only": true,
   "session": "New York analysis window 08:00\u201317:00 local time; scanner is informational.",
@@ -19,12 +19,12 @@
       "price": 1.27964,
       "signal": "BUY SETUP",
       "score": 4,
-      "rsi": 62.59,
-      "atr": 0.000531,
-      "macd": 0.000256,
+      "rsi": 61.14,
+      "atr": 0.000539,
+      "macd": 0.000213,
       "vwap": null,
       "reason": "EMA trend up, RSI momentum up, MACD positive",
-      "candles": 416
+      "candles": 415
     },
     "USD/JPY": {
       "price": 161.800003,
@@ -42,11 +42,11 @@
       "signal": "NEUTRAL",
       "score": -1,
       "rsi": 50.0,
-      "atr": 0.000157,
-      "macd": 3e-05,
+      "atr": 0.000171,
+      "macd": 3.2e-05,
       "vwap": null,
       "reason": "MACD negative",
-      "candles": 430
+      "candles": 429
     },
     "USD/CHF": {
       "price": 0.8611,
@@ -65,10 +65,10 @@
       "score": 1,
       "rsi": NaN,
       "atr": 0.0,
-      "macd": 1.3e-05,
+      "macd": 1.4e-05,
       "vwap": null,
       "reason": "EMA trend up, MACD negative",
-      "candles": 461
+      "candles": 460
     },
     "NZD/USD": {
       "price": 0.539899,
@@ -76,10 +76,10 @@
       "score": 1,
       "rsi": NaN,
       "atr": 0.0,
-      "macd": 5.5e-05,
+      "macd": 5.9e-05,
       "vwap": null,
       "reason": "EMA trend up, MACD negative",
-      "candles": 444
+      "candles": 443
     },
     "EUR/JPY": {
       "price": 172.800003,
