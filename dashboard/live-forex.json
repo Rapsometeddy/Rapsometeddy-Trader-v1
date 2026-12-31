@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T10:45:31.661929+00:00",
+  "updated_at": "2026-12-31T18:02:59.545334+00:00",
   "paper_only": true,
   "presets": {
     "Balanced": {
@@ -37,8 +37,8 @@
   },
   "markets": {
     "EUR/USD": {
-      "price": 1.06022047996521,
-      "timestamp": 1798713885,
+      "price": 1.0549635887145996,
+      "timestamp": 1798740164,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -99,8 +99,8 @@
       }
     },
     "GBP/USD": {
-      "price": 1.2720866203308105,
-      "timestamp": 1798713885,
+      "price": 1.2675557136535645,
+      "timestamp": 1798740164,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -161,8 +161,8 @@
       }
     },
     "USD/JPY": {
-      "price": 162.51699829101562,
-      "timestamp": 1798713931,
+      "price": 162.8260040283203,
+      "timestamp": 1798740178,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -223,8 +223,8 @@
       }
     },
     "USD/CAD": {
-      "price": 1.4429999589920044,
-      "timestamp": 1798713931,
+      "price": 1.4444400072097778,
+      "timestamp": 1798740178,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -285,8 +285,8 @@
       }
     },
     "USD/CHF": {
-      "price": 0.8716099858283997,
-      "timestamp": 1798713931,
+      "price": 0.8736100196838379,
+      "timestamp": 1798740179,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -347,8 +347,8 @@
       }
     },
     "AUD/USD": {
-      "price": 0.6485504508018494,
-      "timestamp": 1798713825,
+      "price": 0.6480041146278381,
+      "timestamp": 1798740104,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -409,8 +409,8 @@
       }
     },
     "NZD/USD": {
-      "price": 0.533988356590271,
-      "timestamp": 1798713825,
+      "price": 0.5326231718063354,
+      "timestamp": 1798740104,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -471,8 +471,8 @@
       }
     },
     "EUR/JPY": {
-      "price": 172.23800659179688,
-      "timestamp": 1798713932,
+      "price": 171.72900390625,
+      "timestamp": 1798740179,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
@@ -533,8 +533,8 @@
       }
     },
     "GBP/JPY": {
-      "price": 206.72000122070312,
-      "timestamp": 1798713932,
+      "price": 206.38999938964844,
+      "timestamp": 1798740179,
       "presets": {
         "Balanced": {
           "starting_balance": 10000.0,
