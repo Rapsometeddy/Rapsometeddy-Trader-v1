@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T04:07:39.040782+00:00",
+  "updated_at": "2027-01-01T12:49:08.597301+00:00",
   "timeframe": "15m",
   "paper_only": true,
   "session": "New York analysis window 08:00\u201317:00 local time; scanner is informational.",
@@ -8,78 +8,78 @@
       "price": 1.055186,
       "signal": "NEUTRAL",
       "score": 0,
-      "rsi": 56.67,
-      "atr": 0.000262,
-      "macd": -0.000309,
+      "rsi": 62.97,
+      "atr": 0.00023,
+      "macd": -0.000253,
       "vwap": null,
       "reason": "EMA trend down, RSI momentum up, MACD positive",
-      "candles": 382
+      "candles": 383
     },
     "GBP/USD": {
       "price": 1.266689,
       "signal": "NEUTRAL",
-      "score": -2,
-      "rsi": 41.67,
-      "atr": 0.000278,
-      "macd": -0.000432,
+      "score": -1,
+      "rsi": 51.05,
+      "atr": 0.000214,
+      "macd": -0.000399,
       "vwap": null,
-      "reason": "EMA trend down, RSI momentum down, MACD positive",
-      "candles": 384
+      "reason": "EMA trend down, MACD positive",
+      "candles": 386
     },
     "USD/JPY": {
-      "price": 162.863998,
+      "price": 162.550003,
       "signal": "NEUTRAL",
-      "score": 0,
-      "rsi": 41.85,
-      "atr": 0.052358,
-      "macd": 0.021515,
+      "score": -1,
+      "rsi": NaN,
+      "atr": 0.0,
+      "macd": -0.02948,
       "vwap": null,
-      "reason": "EMA trend up, RSI momentum down, MACD negative",
-      "candles": 380
+      "reason": "EMA trend down, MACD positive",
+      "candles": 410
     },
     "USD/CAD": {
       "price": 1.4464,
       "signal": "NEUTRAL",
-      "score": 2,
-      "rsi": 56.76,
-      "atr": 0.000276,
-      "macd": 0.000419,
+      "score": 0,
+      "rsi": 0.0,
+      "atr": 1.6e-05,
+      "macd": 0.000151,
       "vwap": null,
-      "reason": "EMA trend up, RSI momentum up, MACD negative",
-      "candles": 388
+      "reason": "EMA trend up, RSI momentum down, MACD negative",
+      "candles": 401
     },
     "USD/CHF": {
       "price": 0.87434,
       "signal": "NEUTRAL",
-      "score": 2,
-      "rsi": 55.11,
-      "atr": 0.000302,
-      "macd": 0.000438,
+      "score": 1,
+      "rsi": 51.44,
+      "atr": 0.000281,
+      "macd": 0.00041,
       "vwap": null,
-      "reason": "EMA trend up, RSI momentum up, MACD negative",
-      "candles": 379
+      "reason": "EMA trend up, MACD negative",
+      "candles": 380
     },
     "AUD/USD": {
-      "price": 0.647794,
-      "signal": "NEUTRAL",
-      "score": -1,
-      "rsi": 50.0,
-      "atr": 7.8e-05,
-      "macd": -0.000106,
+      "price": 0.647752,
+      "signal": "SELL SETUP",
+      "score": -4,
+      "rsi": 0.0,
+      "atr": 3e-06,
+      "macd": -2e-06,
       "vwap": null,
-      "reason": "EMA trend down, MACD positive",
-      "candles": 397
+      "reason": "EMA trend down, RSI momentum down, MACD negative",
+      "candles": 422
     },
     "NZD/USD": {
       "price": 0.531887,
       "signal": "NEUTRAL",
       "score": -1,
-      "rsi": 50.0,
-      "atr": 3.2e-05,
-      "macd": -9.5e-05,
+      "rsi": NaN,
+      "atr": 0.0,
+      "macd": -3.4e-05,
       "vwap": null,
       "reason": "EMA trend down, MACD positive",
-      "candles": 398
+      "candles": 419
     },
     "EUR/JPY": {
       "price": 171.785995,
@@ -93,15 +93,15 @@
       "candles": 387
     },
     "GBP/JPY": {
-      "price": 206.585007,
+      "price": 206.304993,
       "signal": "NEUTRAL",
-      "score": 2,
-      "rsi": 55.57,
-      "atr": 0.127144,
-      "macd": 0.010073,
+      "score": -1,
+      "rsi": NaN,
+      "atr": 0.0,
+      "macd": -0.020968,
       "vwap": null,
-      "reason": "RSI momentum up, MACD positive",
-      "candles": 387
+      "reason": "EMA trend down, MACD positive",
+      "candles": 411
     },
     "AAPL": {
       "price": 337.329987,
